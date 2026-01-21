@@ -1,0 +1,26 @@
+Build a comprehensive "Chronic Condition Management Platform." This is a full-stack web application with a secure backend, designed for patients with chronic illnesses to track their symptoms, treatments, and lifestyle factors over the long term. The platform will require user accounts and will securely store all patient-entered data. Its core purpose is to provide a holistic view of the patient's health, enabling both the patient and their care team to identify triggers, track treatment efficacy, and make more informed health decisions. The system must support the logging of multiple data types, integrate with external APIs for environmental data, and provide a powerful analytics dashboard.
+
+#### System Architecture
+* **Frontend**: A responsive single-page application (SPA) using a framework like React or Vue.
+* **Backend**: A secure RESTful or GraphQL API.
+* **Database**: A time-series capable database (e.g., TimescaleDB, InfluxDB) or a standard relational database (e.g., PostgreSQL).
+
+#### Core Features
+* **User Authentication**: Secure signup/login system with encrypted passwords and session management.
+* **Data Logging**:
+    * A unified logging interface where users can add entries for:
+        * Symptoms (e.g., pain level, fatigue).
+        * Medications/Treatments (e.g., took 20mg of X).
+        * Lifestyle Factors (e.g., diet, exercise, sleep quality).
+    * All entries must be timestamped.
+* **External API Integration**:
+    * The system must automatically pull and store relevant environmental data based on the user's location (e.g., city), such as weather conditions and air quality index from a public API.
+* **Analytics & Correlation Dashboard**:
+    * A dedicated section for data visualization.
+    * Users must be able to generate charts that overlay their logged symptoms with other logged data (e.g., sleep quality vs. pain level).
+    * The system should be able to run and display correlations between user-logged data and the automatically fetched environmental data.
+* **Data Export**: Users must have the ability to export their complete data history as a CSV file.
+
+#### Security & Privacy
+* All user data must be encrypted at rest and in transit.
+* The application must be compliant with best practices for handling sensitive health data.
